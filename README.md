@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides detailed weather information for any city using the Open-Meteo API.
 
+<a href="https://glama.ai/mcp/servers/@dimonets/mcp-weather-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@dimonets/mcp-weather-server/badge" alt="Weather Server MCP server" />
+</a>
+
 ## Features
 
 - 🌤️ **Real-time weather data** for any city worldwide
